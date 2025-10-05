@@ -1,0 +1,29 @@
+name: mayur
+description: Smart Analytics App with voice, local storage, theme, charts
+publish_to: "none"
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & fonts
+  google_fonts: ^6.1.0
+
+  # Charting (modern, Flutter 3+ compatible)
+  fl_chart: ^0.69.0
+
+  # Local storage
+  shared_preferences: ^2.1.1
+
+  # Voice recognition (NOT supported on web)
+  speech_to_text: ^6.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
